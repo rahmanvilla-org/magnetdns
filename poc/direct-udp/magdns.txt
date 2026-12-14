@@ -1,5 +1,3 @@
 # MagDNS direct UDP test v1
 # device | public IPv4 | UDP port | socket generation | observed UTC | expires UTC
-# Only live STUN mappings are published. No keys or credentials in this file.
-# ubuntu-docker: pending
-# android-device1: pending
+android-device1 | 72.136.110.178 | 57833 | d09ea5413b9004b4 | 2026-12-14T21:22:49.294481Z | 2026-12-14T21:24:49.294481Z
