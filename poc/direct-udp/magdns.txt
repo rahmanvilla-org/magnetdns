@@ -1,4 +1,4 @@
 # MagDNS direct UDP test v1
 # device | public IPv4 | UDP port | socket generation | observed UTC | expires UTC
 android-device1 | 72.136.110.178 | 57800 | e2f85859689fb15 | 2026-12-14T21:33:09.928751Z | 2026-12-14T21:35:09.928751Z
-ubuntu-docker | 142.198.255.137 | 51993 | ed03005a7d411929 | 2026-12-14T21:33:02Z | 2026-12-14T21:35:02Z
+ubuntu-docker | 142.198.255.137 | 51993 | ed03005a7d411929 | 2026-12-14T21:34:05Z | 2026-12-14T21:36:05Z
