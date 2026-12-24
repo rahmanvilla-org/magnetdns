@@ -46,7 +46,7 @@ body.arevuru-portal{margin:0;background:var(--portal-bg);color:var(--color-main-
 <h2>Step 1 — Install VPN</h2>
 
 <p><a class="arevuru-button"
-href="https://raw.githubusercontent.com/rahmanvilla-org/magnetdns/main/releases/rahmanvilla-vpn.apk?v=105"
+id="apk" href="https://raw.githubusercontent.com/rahmanvilla-org/magnetdns/main/releases/rahmanvilla-vpn.apk"
 download="rahmanvilla-vpn.apk">Install rahmanvilla-vpn</a></p>
 
 <p class="arevuru-muted">Skip this step if already installed.</p>
@@ -116,6 +116,6 @@ if(invite){
 }else{n.textContent="Open your original invitation email or ask the administrator for a new invitation.";}
 </script>
 
-</body>
+<script>fetch('version.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(v=>{document.getElementById('apk').href=v.apk;}).catch(()=>{});</script></body>
 </html>
 
